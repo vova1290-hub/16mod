@@ -26,5 +26,7 @@ function testErrorScope(fn) {
     console.error(error);
   }
 }
+
+
 testErrorScope(localError);
 testErrorScope(globalError);
